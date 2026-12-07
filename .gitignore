@@ -1,0 +1,23 @@
+node_modules/
+.DS_Store
+.env
+
+# Media is never committed: footage, voice, sound effects, renders, screenshots.
+# It lives on disk only. public/fonts is the one exception (needed to render).
+public/*
+!public/fonts/
+_local/
+out/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.jpg
+*.jpeg
+
+# Read-only clones of other codebases, made by scripts/source.sh.
+sources/
+
+# Paid font: supply your own copy (see README).
+public/fonts/Recoleta-*

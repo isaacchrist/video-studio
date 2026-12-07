@@ -1,0 +1,3 @@
+# Codebases the studio can read, one per line: <name> <git url> [branch]
+# Clone or refresh one with: scripts/source.sh <name>   (lands in sources/<name>, read-only)
+tezera https://github.com/oseiyoke/easyhire.git main
