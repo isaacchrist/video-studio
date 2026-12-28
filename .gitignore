@@ -21,3 +21,7 @@ sources/
 
 # Paid font: supply your own copy (see README).
 public/fonts/Recoleta-*
+
+# Python bytecode
+__pycache__/
+*.pyc

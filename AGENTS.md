@@ -37,7 +37,10 @@ Codex-facing brief. The full, authoritative pipeline is the Claude Code skill at
   `HookCardSquare` (open), `EndCardSquare` (close), `Timer` (elapsed overlay),
   `TezeraLogo`.
 - `scripts/` - `transcribe.sh`, `clean-vo.sh`, `mix-audio.sh`, `mux.sh`,
-  `contact-sheet.sh`, `cut-segment.sh`.
+  `contact-sheet.sh`, `cut-segment.sh`, plus:
+  - `render-chunked.sh`: fast, resumable render (GPU + CPU workers, cached chunks); use it for anything over a minute.
+  - `voice-clone.py`: the founder's cloned voice, local (skill `cloned-voice`).
+  - `make-pad.py`: a soft background music pad composed in code (no licence needed).
 - `src/brand.ts` - Editorial palette (bg white `#FFFFFF` (no cream), ink `#0D0C23`, accent `#DF592F`,
   dark CTA `#0D0C23`), Recoleta headlines + DM Sans UI. Flat, no shadows.
 - `src/Root.tsx` - registers the active `<Composition>`. Reverts to an empty stub
@@ -53,8 +56,9 @@ scripts/clean-vo.sh <in> <out.wav> [trim_s]
 # find/excise a bad stretch (CFR re-encode)
 scripts/contact-sheet.sh <video> [spf] [cols] [out]
 scripts/cut-segment.sh <in> <out> <start_s> <end_s> [fps]
-# render a registered composition
+# render a registered composition (short) / long renders: chunked, GPU, resumable
 npx remotion render <CompId> out/<demo>-silent.mp4 --codec h264
+scripts/render-chunked.sh <entry.ts> <CompId> out/<name>.mp4 [audio.wav]
 # mix ducked bed + mux back onto the silent render
 scripts/mix-audio.sh <vo.wav> <music> out/audio.wav <total_s> [music_db]
 scripts/mux.sh out/<demo>-silent.mp4 out/audio.wav out/<demo>.mp4

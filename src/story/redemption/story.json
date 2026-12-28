@@ -1,0 +1,2967 @@
+{
+  "title": "Why God Made Us Free",
+  "voice": {
+    "voice_id": "iP95p4xoKVk53GoZ742B",
+    "name": "Chris",
+    "model_id": "eleven_multilingual_v2",
+    "stability": 0.35,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "speed": 1.14
+  },
+  "render": {
+    "scale": 0.5,
+    "samples": 8,
+    "step": 2,
+    "motion_blur": false
+  },
+  "music": null,
+  "shots": [
+    {
+      "id": "s01",
+      "text": "If you're God, and you shape a man out of clay,",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            -1.2,
+            -6.5,
+            4.2
+          ],
+          "look": [
+            0.0,
+            0.2,
+            1.1
+          ]
+        },
+        "to": {
+          "pos": [
+            0.55,
+            -1.15,
+            1.72
+          ],
+          "look": [
+            -0.28,
+            0.0,
+            1.58
+          ]
+        },
+        "lens": 32
+      },
+      "hide": [
+        "Adam"
+      ],
+      "motion": [
+        {
+          "type": "fleshy",
+          "keys": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "type": "mould",
+          "god": "God",
+          "man": "Man"
+        }
+      ],
+      "step": 3,
+      "clip": true
+    },
+    {
+      "id": "s02",
+      "text": "you have someone to love.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            0.3,
+            -1.0,
+            1.68
+          ],
+          "look": [
+            -0.3,
+            0.0,
+            1.6
+          ]
+        },
+        "to": {
+          "pos": [
+            0.2,
+            -0.88,
+            1.64
+          ],
+          "look": [
+            -0.3,
+            0.0,
+            1.58
+          ]
+        },
+        "lens": 40
+      },
+      "keyword": {
+        "text": "LOVE",
+        "color": "#FF4FB4",
+        "emoji": "❤️"
+      },
+      "hide": [
+        "Adam"
+      ],
+      "motion": [
+        {
+          "type": "fleshy",
+          "keys": [
+            [
+              0.05,
+              0
+            ],
+            [
+              0.7,
+              1
+            ]
+          ]
+        },
+        {
+          "type": "mould",
+          "god": "God",
+          "man": "Man",
+          "release": [
+            0.4,
+            0.95
+          ]
+        }
+      ],
+      "step": 3,
+      "clip": true
+    },
+    {
+      "id": "s03",
+      "text": "But someone who can't say no is only a puppet.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            0.5,
+            -2.2,
+            1.55
+          ],
+          "look": [
+            -0.12,
+            0.0,
+            1.42
+          ]
+        },
+        "to": {
+          "pos": [
+            0.42,
+            -1.85,
+            1.55
+          ],
+          "look": [
+            -0.15,
+            0.0,
+            1.42
+          ]
+        },
+        "lens": 35
+      },
+      "keyword": {
+        "text": "PUPPET",
+        "color": "#3FD0FF"
+      },
+      "hide": [
+        "Man",
+        "ClayMound"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            -0.3,
+            0.0
+          ],
+          "face": 75.6
+        },
+        {
+          "type": "puppet",
+          "man": "Adam",
+          "strings": true,
+          "period": 1.3
+        },
+        {
+          "type": "mould",
+          "god": "God",
+          "man": "Adam",
+          "release": [
+            -1,
+            0
+          ]
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s04",
+      "text": "So you plant one tree in the garden, and tell him: don't eat from this one.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            0.7,
+            -6.6,
+            1.75
+          ],
+          "look": [
+            0.7,
+            0.6,
+            1.85
+          ]
+        },
+        "to": {
+          "pos": [
+            0.2,
+            -2.5,
+            1.75
+          ],
+          "look": [
+            0.25,
+            0.0,
+            1.75
+          ]
+        },
+        "lens": 32
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "at": 2.2,
+          "text": "DON'T EAT FROM IT",
+          "x": 540,
+          "y": 330
+        }
+      ],
+      "hide": [
+        "Man",
+        "ClayMound"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            -0.1,
+            -0.55
+          ],
+          "face": 70
+        },
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            1.5,
+            -0.6
+          ],
+          "face": -70
+        },
+        {
+          "type": "halo",
+          "rig": "God",
+          "size": 1.9,
+          "strength": 2.5
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "L",
+          "target": {
+            "obj": "Fruit",
+            "offset": [
+              -0.08,
+              -0.12,
+              -0.02
+            ]
+          },
+          "span": [
+            0.35,
+            0.6
+          ]
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s05",
+      "text": "That's what free will looks like.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            0.9,
+            -3.4,
+            1.6
+          ],
+          "look": [
+            0.9,
+            1.0,
+            1.45
+          ]
+        },
+        "to": {
+          "pos": [
+            0.9,
+            -3.0,
+            1.6
+          ],
+          "look": [
+            0.9,
+            1.0,
+            1.45
+          ]
+        },
+        "lens": 35
+      },
+      "keyword": {
+        "text": "FREE WILL",
+        "color": "#FFD23F"
+      },
+      "hide": [
+        "Man",
+        "ClayMound"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            -0.05,
+            0.9
+          ],
+          "face": 80
+        },
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            1.85,
+            0.8
+          ],
+          "face": -80
+        },
+        {
+          "type": "halo",
+          "rig": "God",
+          "size": 1.9,
+          "strength": 2.5
+        },
+        {
+          "type": "arms",
+          "rig": "God",
+          "preset": "welcome"
+        }
+      ],
+      "beats": [
+        {
+          "u": 0.3,
+          "camera": {
+            "pos": [
+              0.75,
+              -3.6,
+              1.65
+            ],
+            "look": [
+              0.75,
+              0.0,
+              1.6
+            ],
+            "lens": 33
+          }
+        },
+        {
+          "word": "free",
+          "u": 0.9,
+          "camera": {
+            "pos": [
+              0.15,
+              -1.9,
+              1.7
+            ],
+            "look": [
+              0.05,
+              0.0,
+              1.7
+            ],
+            "lens": 40
+          },
+          "zoom": [
+            1.0,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "text": "But the man eats.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            3.08,
+            -0.85,
+            1.75
+          ],
+          "look": [
+            3.02,
+            1.3,
+            1.78
+          ]
+        },
+        "to": {
+          "pos": [
+            3.04,
+            -0.45,
+            1.76
+          ],
+          "look": [
+            3.0,
+            1.3,
+            1.8
+          ]
+        },
+        "lens": 35
+      },
+      "hide": [
+        "Man",
+        "ClayMound",
+        "God"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            3.28,
+            1.3
+          ],
+          "face": -90
+        },
+        {
+          "type": "reach",
+          "rig": "Adam",
+          "side": "R",
+          "target": "Fruit",
+          "hand": [
+            -0.5,
+            0.0,
+            0.8
+          ],
+          "span": [
+            0.0,
+            0.38
+          ],
+          "back": [
+            0.62,
+            0.95
+          ]
+        },
+        {
+          "type": "hold",
+          "obj": "Fruit",
+          "rig": "Adam",
+          "side": "R",
+          "offset": [
+            0,
+            0,
+            0.03
+          ],
+          "from": 0.42
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s07",
+      "text": "He chooses himself over you. Now he is sinful, and he will die.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            0.9,
+            -0.6,
+            1.65
+          ],
+          "look": [
+            0.6,
+            1.0,
+            1.55
+          ]
+        },
+        "to": {
+          "pos": [
+            0.85,
+            -0.35,
+            1.62
+          ],
+          "look": [
+            0.6,
+            1.0,
+            1.55
+          ]
+        },
+        "lens": 35
+      },
+      "keyword": {
+        "text": "SINFUL & MORTAL",
+        "color": "#FF3B3B"
+      },
+      "hide": [
+        "ClayMound",
+        "God",
+        "Man"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            0.6,
+            1.0
+          ],
+          "face": -15
+        },
+        {
+          "type": "reach",
+          "rig": "Adam",
+          "side": "R",
+          "target": {
+            "rig": "Adam",
+            "bone": "upperarm01.R",
+            "offset": [
+              -0.05,
+              -0.33,
+              -0.18
+            ]
+          },
+          "span": [
+            0,
+            0.2
+          ]
+        },
+        {
+          "type": "hold",
+          "obj": "Fruit",
+          "rig": "Adam",
+          "side": "R",
+          "offset": [
+            0,
+            0,
+            0.03
+          ]
+        },
+        {
+          "type": "reach",
+          "rig": "Adam",
+          "side": "L",
+          "target": {
+            "rig": "Adam",
+            "bone": "head",
+            "offset": [
+              0.07,
+              -0.02,
+              0.14
+            ]
+          },
+          "hand": [
+            -0.3,
+            0.2,
+            0.6
+          ],
+          "span": [
+            0.45,
+            0.65
+          ],
+          "palm": {
+            "rig": "Adam",
+            "bone": "head",
+            "offset": [
+              0,
+              0,
+              0.1
+            ]
+          }
+        }
+      ],
+      "clip": true,
+      "span": [
+        0,
+        0.7
+      ]
+    },
+    {
+      "id": "s08",
+      "text": "So you lead him out of the garden, so he won't live forever like that.",
+      "scene": "eden_gate",
+      "camera": {
+        "from": {
+          "pos": [
+            0.3,
+            -7.0,
+            1.7
+          ],
+          "look": [
+            0,
+            4,
+            2.3
+          ]
+        },
+        "to": {
+          "pos": [
+            0.2,
+            -5.2,
+            1.7
+          ],
+          "look": [
+            0,
+            3,
+            2.0
+          ]
+        },
+        "lens": 30
+      },
+      "motion": [
+        {
+          "type": "walk",
+          "rig": "God",
+          "from": [
+            -0.45,
+            8.5
+          ],
+          "to": [
+            -0.45,
+            1.2
+          ]
+        },
+        {
+          "type": "walk",
+          "rig": "Adam",
+          "from": [
+            0.45,
+            8.0
+          ],
+          "to": [
+            0.45,
+            0.7
+          ]
+        },
+        {
+          "type": "halo",
+          "rig": "God",
+          "size": 1.9,
+          "strength": 2.5
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s09",
+      "text": "You could just forgive him,",
+      "scene": "eden_gate",
+      "camera": {
+        "from": {
+          "pos": [
+            0.9,
+            -1.9,
+            1.65
+          ],
+          "look": [
+            0,
+            0.6,
+            1.6
+          ]
+        },
+        "to": {
+          "pos": [
+            0.7,
+            -1.5,
+            1.65
+          ],
+          "look": [
+            0,
+            0.6,
+            1.6
+          ]
+        },
+        "lens": 35
+      },
+      "keyword": {
+        "text": "FORGIVE?",
+        "color": "#3FD0FF"
+      },
+      "motion": [
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            -0.4,
+            0.6
+          ],
+          "face": -70
+        },
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            0.4,
+            0.5
+          ],
+          "face": -10
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "L",
+          "target": {
+            "rig": "Adam",
+            "bone": "upperarm01.R",
+            "offset": [
+              0,
+              0.03,
+              0.1
+            ]
+          },
+          "hand": [
+            1,
+            0.3,
+            -0.6
+          ],
+          "span": [
+            0.1,
+            0.5
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "u": 0.05,
+          "camera": {
+            "pos": [
+              0.9,
+              -1.9,
+              1.65
+            ],
+            "look": [
+              0,
+              0.6,
+              1.6
+            ],
+            "lens": 35
+          }
+        },
+        {
+          "word": "forgive",
+          "u": 0.7,
+          "camera": {
+            "pos": [
+              0.6,
+              -1.3,
+              1.65
+            ],
+            "look": [
+              0,
+              0.6,
+              1.6
+            ],
+            "lens": 38
+          },
+          "zoom": [
+            1.0,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "text": "but now the problem isn't the man. It's your justice.",
+      "scene": "court",
+      "camera": {
+        "from": {
+          "pos": [
+            -1.2,
+            -4.5,
+            3.6
+          ],
+          "look": [
+            -0.6,
+            3.5,
+            1.2
+          ]
+        },
+        "to": {
+          "pos": [
+            -0.6,
+            -0.8,
+            2.1
+          ],
+          "look": [
+            0,
+            4.6,
+            1.9
+          ]
+        },
+        "lens": 24
+      },
+      "keyword": {
+        "text": "JUSTICE",
+        "color": "#FFD23F"
+      },
+      "hide": [
+        "Death",
+        "Tablet1",
+        "Tablet2"
+      ],
+      "step": 3,
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              -1.2,
+              -4.5,
+              3.6
+            ],
+            "look": [
+              -0.6,
+              3.5,
+              1.2
+            ],
+            "lens": 24
+          }
+        },
+        {
+          "word": "man",
+          "u": 0,
+          "camera": {
+            "pos": [
+              -2.0,
+              1.7,
+              1.7
+            ],
+            "look": [
+              -2.4,
+              0.35,
+              1.55
+            ],
+            "lens": 35
+          }
+        },
+        {
+          "word": "justice",
+          "u": 0,
+          "camera": {
+            "pos": [
+              0.25,
+              2.0,
+              1.8
+            ],
+            "look": [
+              0,
+              4.8,
+              1.8
+            ],
+            "lens": 35
+          },
+          "zoom": [
+            1.0,
+            1.12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "text": "A judge who lets the guilty walk free is not a good judge,",
+      "scene": "court",
+      "camera": {
+        "from": {
+          "pos": [
+            0.35,
+            1.5,
+            1.8
+          ],
+          "look": [
+            0,
+            4.8,
+            1.8
+          ]
+        },
+        "to": {
+          "pos": [
+            0.25,
+            2.1,
+            1.8
+          ],
+          "look": [
+            0,
+            4.8,
+            1.8
+          ]
+        },
+        "lens": 35
+      },
+      "hide": [
+        "Death",
+        "Tablet1",
+        "Tablet2"
+      ],
+      "motion": [
+        {
+          "type": "hold",
+          "obj": "Gavel",
+          "rig": "God",
+          "side": "R",
+          "offset": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "R",
+          "path": [
+            [
+              0,
+              [
+                -0.35,
+                4.35,
+                1.62
+              ]
+            ],
+            [
+              0.25,
+              [
+                -0.35,
+                4.4,
+                2.05
+              ]
+            ],
+            [
+              0.42,
+              [
+                -0.35,
+                4.3,
+                1.55
+              ]
+            ],
+            [
+              0.6,
+              [
+                -0.35,
+                4.4,
+                2.0
+              ]
+            ],
+            [
+              0.78,
+              [
+                -0.35,
+                4.3,
+                1.55
+              ]
+            ],
+            [
+              1,
+              [
+                -0.35,
+                4.3,
+                1.6
+              ]
+            ]
+          ],
+          "hand": [
+            0,
+            -0.7,
+            -0.3
+          ]
+        }
+      ],
+      "clip": true,
+      "span": [
+        0,
+        0.85
+      ]
+    },
+    {
+      "id": "s12",
+      "text": "and the price of sin is death.",
+      "scene": "court",
+      "camera": {
+        "from": {
+          "pos": [
+            1.55,
+            2.55,
+            1.6
+          ],
+          "look": [
+            1.05,
+            4.05,
+            1.6
+          ]
+        },
+        "to": {
+          "pos": [
+            1.4,
+            2.95,
+            1.62
+          ],
+          "look": [
+            1.05,
+            4.05,
+            1.62
+          ]
+        },
+        "lens": 45
+      },
+      "keyword": {
+        "text": "SIN = DEATH",
+        "color": "#FF3B3B"
+      },
+      "step": 3,
+      "hide": [
+        "Tablet1",
+        "Tablet2"
+      ],
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              0.3,
+              2.6,
+              1.95
+            ],
+            "look": [
+              0,
+              4.85,
+              1.95
+            ],
+            "lens": 45
+          }
+        },
+        {
+          "word": "price",
+          "u": 0,
+          "camera": {
+            "pos": [
+              1.55,
+              2.55,
+              1.6
+            ],
+            "look": [
+              1.05,
+              4.05,
+              1.6
+            ],
+            "lens": 45
+          }
+        },
+        {
+          "word": "death",
+          "u": 0,
+          "camera": {
+            "pos": [
+              1.45,
+              2.85,
+              1.65
+            ],
+            "look": [
+              1.25,
+              4.8,
+              1.85
+            ],
+            "lens": 38
+          },
+          "zoom": [
+            1.0,
+            1.12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s13",
+      "text": "So a lamb dies in the man's place.",
+      "scene": "desert",
+      "camera": {
+        "from": {
+          "pos": [
+            2.4,
+            0.9,
+            1.75
+          ],
+          "look": [
+            0.1,
+            2.45,
+            1.3
+          ]
+        },
+        "to": {
+          "pos": [
+            1.9,
+            1.25,
+            1.65
+          ],
+          "look": [
+            0.1,
+            2.45,
+            1.3
+          ]
+        },
+        "lens": 35
+      },
+      "hide": [
+        "Fire",
+        "Lamb2",
+        "God"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            0.12,
+            2.62
+          ],
+          "face": 0
+        },
+        {
+          "type": "reach",
+          "rig": "Adam",
+          "side": "L",
+          "target": {
+            "obj": "Lamb",
+            "offset": [
+              0.05,
+              0.12,
+              0.4
+            ]
+          },
+          "hand": [
+            0,
+            -0.4,
+            -0.8
+          ],
+          "span": [
+            0.2,
+            0.6
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "u": 0.1,
+          "camera": {
+            "pos": [
+              1.6,
+              -2.4,
+              1.9
+            ],
+            "look": [
+              0.1,
+              2.2,
+              1.15
+            ],
+            "lens": 35
+          }
+        },
+        {
+          "word": "dies",
+          "u": 0.8,
+          "camera": {
+            "pos": [
+              1.9,
+              1.25,
+              1.65
+            ],
+            "look": [
+              0.1,
+              2.45,
+              1.3
+            ],
+            "lens": 35
+          },
+          "zoom": [
+            1.0,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s14",
+      "text": "That's called a sacrifice.",
+      "scene": "desert",
+      "camera": {
+        "from": {
+          "pos": [
+            -3.2,
+            -3.6,
+            1.5
+          ],
+          "look": [
+            0,
+            2,
+            1.2
+          ]
+        },
+        "to": {
+          "pos": [
+            -2.5,
+            -2.6,
+            1.45
+          ],
+          "look": [
+            0,
+            2,
+            1.2
+          ]
+        },
+        "lens": 30
+      },
+      "keyword": {
+        "text": "SACRIFICE",
+        "color": "#FF8A2B"
+      },
+      "hide": [
+        "Lamb",
+        "Lamb2",
+        "God"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            -1.15,
+            2.3
+          ],
+          "face": -25
+        }
+      ],
+      "step": 3,
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              -3.2,
+              -3.6,
+              1.5
+            ],
+            "look": [
+              0,
+              2,
+              1.2
+            ],
+            "lens": 30
+          }
+        },
+        {
+          "word": "sacrifice",
+          "u": 0,
+          "camera": {
+            "pos": [
+              -2.2,
+              -2.2,
+              1.45
+            ],
+            "look": [
+              0,
+              2,
+              1.25
+            ],
+            "lens": 32
+          },
+          "zoom": [
+            1.0,
+            1.12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s15",
+      "text": "But a lamb isn't worth a man.",
+      "scene": "desert",
+      "camera": {
+        "from": {
+          "pos": [
+            0.4,
+            -2.7,
+            0.9
+          ],
+          "look": [
+            0.75,
+            0.6,
+            1.0
+          ]
+        },
+        "to": {
+          "pos": [
+            0.5,
+            -2.25,
+            1.0
+          ],
+          "look": [
+            0.75,
+            0.6,
+            1.1
+          ]
+        },
+        "lens": 32
+      },
+      "keyword": {
+        "text": "LAMB ≠ MAN",
+        "color": "#3BE36B"
+      },
+      "hide": [
+        "Fire",
+        "Lamb",
+        "God"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            0.95,
+            0.9
+          ],
+          "face": 0
+        },
+        {
+          "type": "arms",
+          "rig": "Adam",
+          "preset": "welcome"
+        }
+      ],
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              0.4,
+              -2.7,
+              0.9
+            ],
+            "look": [
+              0.75,
+              0.6,
+              1.0
+            ],
+            "lens": 32
+          }
+        },
+        {
+          "word": "worth",
+          "u": 0.5,
+          "camera": {
+            "pos": [
+              0.5,
+              -2.25,
+              1.0
+            ],
+            "look": [
+              0.75,
+              0.6,
+              1.1
+            ],
+            "lens": 32
+          },
+          "zoom": [
+            1.0,
+            1.08
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s16",
+      "text": "Only a man with no sin at all could take his place.",
+      "scene": "desert",
+      "camera": {
+        "from": {
+          "pos": [
+            1.3,
+            -1.0,
+            1.5
+          ],
+          "look": [
+            0.9,
+            4,
+            2.4
+          ]
+        },
+        "to": {
+          "pos": [
+            1.1,
+            -1.7,
+            1.2
+          ],
+          "look": [
+            0.2,
+            9,
+            4.5
+          ]
+        },
+        "lens": 30
+      },
+      "hide": [
+        "Fire",
+        "Lamb",
+        "Lamb2"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            0.9,
+            0.6
+          ],
+          "face": 180
+        },
+        {
+          "type": "arms",
+          "rig": "Adam",
+          "dirs": {
+            "head": [
+              0,
+              0.45,
+              1
+            ]
+          }
+        },
+        {
+          "type": "move",
+          "obj": "God",
+          "keys": [
+            [
+              0,
+              [
+                0,
+                9,
+                11
+              ]
+            ],
+            [
+              1,
+              [
+                0,
+                9,
+                3.2
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "arms",
+          "rig": "God",
+          "preset": "welcome"
+        },
+        {
+          "type": "halo",
+          "rig": "God",
+          "size": 3.0,
+          "strength": 5
+        }
+      ],
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              0.9,
+              1.65,
+              1.66
+            ],
+            "look": [
+              0.9,
+              0.6,
+              1.62
+            ],
+            "lens": 45
+          }
+        },
+        {
+          "word": "no",
+          "u": 0.3,
+          "camera": {
+            "pos": [
+              1.3,
+              -1.0,
+              1.5
+            ],
+            "look": [
+              0.9,
+              4,
+              2.4
+            ],
+            "lens": 30
+          }
+        },
+        {
+          "word": "take",
+          "u": 0.75,
+          "camera": {
+            "pos": [
+              1.1,
+              -1.7,
+              1.2
+            ],
+            "look": [
+              0.2,
+              9,
+              5.5
+            ],
+            "lens": 30
+          },
+          "zoom": [
+            1.0,
+            1.15
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s17",
+      "text": "You're the only one without sin, but God can't die.",
+      "scene": "village",
+      "camera": {
+        "from": {
+          "pos": [
+            0.5,
+            4,
+            6.5
+          ],
+          "look": [
+            0,
+            18,
+            1.2
+          ]
+        },
+        "to": {
+          "pos": [
+            0.3,
+            7,
+            4.2
+          ],
+          "look": [
+            0,
+            15,
+            1.4
+          ]
+        },
+        "lens": 28
+      },
+      "keyword": {
+        "text": "GOD CAN'T DIE",
+        "color": "#3FD0FF"
+      },
+      "motion": [
+        {
+          "type": "walk",
+          "rig": "God",
+          "from": [
+            0,
+            24
+          ],
+          "to": [
+            0,
+            15.5
+          ]
+        },
+        {
+          "type": "halo",
+          "rig": "God",
+          "size": 2.0,
+          "strength": 3
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s18",
+      "text": "So you become a man, and live 33 years without a single sin.",
+      "scene": "village",
+      "camera": {
+        "from": {
+          "pos": [
+            2.6,
+            -0.6,
+            1.55
+          ],
+          "look": [
+            2.0,
+            1.6,
+            1.05
+          ]
+        },
+        "to": {
+          "pos": [
+            2.4,
+            -0.25,
+            1.5
+          ],
+          "look": [
+            2.0,
+            1.6,
+            1.05
+          ]
+        },
+        "lens": 35
+      },
+      "keyword": {
+        "text": "33 YEARS",
+        "color": "#FFD23F"
+      },
+      "motion": [
+        {
+          "type": "move",
+          "obj": "HandPlane",
+          "keys": [
+            [
+              0,
+              [
+                1.8,
+                1.4,
+                0.84
+              ]
+            ],
+            [
+              0.2,
+              [
+                2.2,
+                1.4,
+                0.84
+              ]
+            ],
+            [
+              0.4,
+              [
+                1.8,
+                1.4,
+                0.84
+              ]
+            ],
+            [
+              0.6,
+              [
+                2.2,
+                1.4,
+                0.84
+              ]
+            ],
+            [
+              0.8,
+              [
+                1.8,
+                1.4,
+                0.84
+              ]
+            ],
+            [
+              1,
+              [
+                2.2,
+                1.4,
+                0.84
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "R",
+          "target": {
+            "obj": "HandPlane",
+            "offset": [
+              -0.1,
+              0,
+              0.07
+            ]
+          },
+          "hand": [
+            0.6,
+            0.2,
+            -0.8
+          ]
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "L",
+          "target": {
+            "obj": "HandPlane",
+            "offset": [
+              0.12,
+              0,
+              0.07
+            ]
+          },
+          "hand": [
+            0.6,
+            0.2,
+            -0.8
+          ]
+        }
+      ],
+      "clip": true,
+      "span": [
+        0,
+        0.55
+      ]
+    },
+    {
+      "id": "s19",
+      "text": "That's the incarnation.",
+      "scene": "village",
+      "camera": {
+        "from": {
+          "pos": [
+            0,
+            7.7,
+            1.7
+          ],
+          "look": [
+            0,
+            10,
+            1.6
+          ]
+        },
+        "to": {
+          "pos": [
+            0,
+            6.95,
+            1.7
+          ],
+          "look": [
+            0,
+            8.6,
+            1.6
+          ]
+        },
+        "lens": 50
+      },
+      "keyword": {
+        "text": "INCARNATION",
+        "color": "#FFD23F"
+      },
+      "motion": [
+        {
+          "type": "walk",
+          "rig": "God",
+          "from": [
+            0,
+            10
+          ],
+          "to": [
+            0,
+            8.6
+          ],
+          "ease": false
+        }
+      ],
+      "beats": [
+        {
+          "u": 0.9,
+          "camera": {
+            "pos": [
+              0,
+              6.95,
+              1.7
+            ],
+            "look": [
+              0,
+              8.6,
+              1.6
+            ],
+            "lens": 50
+          },
+          "zoom": [
+            1.0,
+            1.18
+          ],
+          "focus": [
+            50,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s20",
+      "text": "But justice still demands a death.",
+      "scene": "golgotha",
+      "camera": {
+        "from": {
+          "pos": [
+            0.7,
+            2.4,
+            1.5
+          ],
+          "look": [
+            0,
+            6,
+            1.5
+          ]
+        },
+        "to": {
+          "pos": [
+            0.7,
+            1.4,
+            1.5
+          ],
+          "look": [
+            0,
+            4.6,
+            1.5
+          ]
+        },
+        "lens": 32
+      },
+      "hide": [
+        "Crucified",
+        "Adam"
+      ],
+      "motion": [
+        {
+          "type": "attach",
+          "obj": "CarryCross",
+          "rig": "God",
+          "bone": "clavicle.R"
+        },
+        {
+          "type": "walk",
+          "rig": "God",
+          "from": [
+            0,
+            6
+          ],
+          "to": [
+            0,
+            4.6
+          ],
+          "ease": false
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "R",
+          "target": {
+            "rig": "God",
+            "bone": "upperarm01.R",
+            "offset": [
+              0.02,
+              -0.22,
+              0.3
+            ]
+          },
+          "hand": [
+            0,
+            -0.7,
+            0.7
+          ]
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s21",
+      "text": "So you carry a cross, and die in the man's place.",
+      "scene": "golgotha",
+      "camera": {
+        "from": {
+          "pos": [
+            1.7,
+            0.6,
+            1.7
+          ],
+          "look": [
+            0,
+            13,
+            3.0
+          ]
+        },
+        "to": {
+          "pos": [
+            1.25,
+            1.8,
+            1.75
+          ],
+          "look": [
+            0,
+            13,
+            3.2
+          ]
+        },
+        "lens": 32
+      },
+      "hide": [
+        "God",
+        "CarryCross",
+        "Villager0",
+        "Villager1",
+        "Villager2"
+      ],
+      "step": 3,
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              1.7,
+              0.6,
+              1.7
+            ],
+            "look": [
+              0,
+              13,
+              3.0
+            ],
+            "lens": 32
+          }
+        },
+        {
+          "word": "die",
+          "u": 0,
+          "camera": {
+            "pos": [
+              1.25,
+              1.8,
+              1.75
+            ],
+            "look": [
+              0,
+              13,
+              3.2
+            ],
+            "lens": 32
+          },
+          "zoom": [
+            1.0,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s22",
+      "text": "That's redemption.",
+      "scene": "golgotha",
+      "camera": {
+        "from": {
+          "pos": [
+            0.45,
+            9.3,
+            2.9
+          ],
+          "look": [
+            0,
+            12.9,
+            3.4
+          ]
+        },
+        "to": {
+          "pos": [
+            0.3,
+            10.0,
+            3.1
+          ],
+          "look": [
+            0,
+            12.9,
+            3.4
+          ]
+        },
+        "lens": 40
+      },
+      "keyword": {
+        "text": "REDEMPTION",
+        "color": "#FFD23F"
+      },
+      "hide": [
+        "God",
+        "CarryCross",
+        "Villager0",
+        "Villager1",
+        "Villager2",
+        "Adam"
+      ],
+      "step": 3,
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              0.45,
+              9.3,
+              2.9
+            ],
+            "look": [
+              0,
+              12.9,
+              3.4
+            ],
+            "lens": 40
+          },
+          "zoom": [
+            1.0,
+            1.15
+          ],
+          "focus": [
+            50,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s23",
+      "text": "It's why churches put an execution tool on their roofs.",
+      "scene": "city",
+      "camera": {
+        "from": {
+          "pos": [
+            70,
+            -6,
+            1.7
+          ],
+          "look": [
+            70,
+            14,
+            6
+          ]
+        },
+        "to": {
+          "pos": [
+            70,
+            -1,
+            1.6
+          ],
+          "look": [
+            70,
+            14.8,
+            21
+          ]
+        },
+        "lens": 24
+      },
+      "hide": [
+        "Man",
+        "God",
+        "Fog"
+      ],
+      "step": 3,
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              70,
+              -6,
+              1.7
+            ],
+            "look": [
+              70,
+              14,
+              6
+            ],
+            "lens": 24
+          }
+        },
+        {
+          "word": "execution",
+          "u": 0,
+          "camera": {
+            "pos": [
+              70,
+              -1,
+              1.6
+            ],
+            "look": [
+              70,
+              14.8,
+              21
+            ],
+            "lens": 24
+          }
+        },
+        {
+          "word": "roofs",
+          "u": 0,
+          "camera": {
+            "pos": [
+              70,
+              -1,
+              1.6
+            ],
+            "look": [
+              70,
+              14.8,
+              22.3
+            ],
+            "lens": 70
+          },
+          "zoom": [
+            1.0,
+            1.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s24",
+      "text": "But a dead savior can't save anyone.",
+      "scene": "tomb",
+      "camera": {
+        "from": {
+          "pos": [
+            1.5,
+            -6,
+            1.6
+          ],
+          "look": [
+            0,
+            3,
+            1.4
+          ]
+        },
+        "to": {
+          "pos": [
+            0.6,
+            -2.6,
+            1.5
+          ],
+          "look": [
+            0,
+            2.6,
+            1.3
+          ]
+        },
+        "lens": 32
+      },
+      "hide": [
+        "God"
+      ],
+      "step": 3,
+      "beats": [
+        {
+          "u": 0,
+          "camera": {
+            "pos": [
+              1.5,
+              -6,
+              1.6
+            ],
+            "look": [
+              0,
+              3,
+              1.4
+            ],
+            "lens": 32
+          }
+        },
+        {
+          "word": "save",
+          "u": 0,
+          "camera": {
+            "pos": [
+              0.6,
+              -2.6,
+              1.5
+            ],
+            "look": [
+              0,
+              2.6,
+              1.3
+            ],
+            "lens": 32
+          },
+          "zoom": [
+            1.0,
+            1.12
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s25",
+      "text": "So on the 3rd day, you walk out of the grave.",
+      "scene": "tomb",
+      "camera": {
+        "from": {
+          "pos": [
+            0,
+            -3.6,
+            1.6
+          ],
+          "look": [
+            0,
+            3,
+            1.5
+          ]
+        },
+        "to": {
+          "pos": [
+            0,
+            -2.7,
+            1.6
+          ],
+          "look": [
+            0,
+            3,
+            1.5
+          ]
+        },
+        "lens": 32
+      },
+      "keyword": {
+        "text": "3RD DAY",
+        "color": "#FFD23F"
+      },
+      "motion": [
+        {
+          "type": "move",
+          "obj": "Stone",
+          "keys": [
+            [
+              0,
+              [
+                0,
+                2.45,
+                1.25
+              ],
+              [
+                90,
+                0,
+                0
+              ]
+            ],
+            [
+              0.35,
+              [
+                2.6,
+                2.45,
+                1.25
+              ],
+              [
+                90,
+                119,
+                0
+              ]
+            ],
+            [
+              1,
+              [
+                2.6,
+                2.45,
+                1.25
+              ],
+              [
+                90,
+                119,
+                0
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "walk",
+          "rig": "God",
+          "from": [
+            0,
+            4.4
+          ],
+          "to": [
+            0,
+            0.9
+          ],
+          "span": [
+            0.3,
+            1.0
+          ]
+        },
+        {
+          "type": "halo",
+          "rig": "God",
+          "size": 2.0,
+          "strength": 3
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s26",
+      "text": "But what if the man says no again?",
+      "scene": "city",
+      "camera": {
+        "from": {
+          "pos": [
+            -1.9,
+            -0.6,
+            1.75
+          ],
+          "look": [
+            0.8,
+            4,
+            1.6
+          ]
+        },
+        "to": {
+          "pos": [
+            -1.6,
+            0.0,
+            1.72
+          ],
+          "look": [
+            0.8,
+            4,
+            1.6
+          ]
+        },
+        "lens": 35
+      },
+      "keyword": {
+        "text": "NO",
+        "color": "#FF3B3B"
+      },
+      "hide": [
+        "Fog"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Man",
+          "at": [
+            1.0,
+            4.0
+          ],
+          "face": -15
+        },
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            -1.2,
+            1.5
+          ],
+          "face": 140
+        },
+        {
+          "type": "shake",
+          "rig": "Man",
+          "span": [
+            0.45,
+            0.95
+          ],
+          "times": 2,
+          "deg": 20
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s27",
+      "text": "You won't force him. That would make him a puppet again.",
+      "scene": "city",
+      "camera": {
+        "from": {
+          "pos": [
+            -1.7,
+            -0.5,
+            1.8
+          ],
+          "look": [
+            0.8,
+            5,
+            1.5
+          ]
+        },
+        "to": {
+          "pos": [
+            -1.5,
+            0.2,
+            1.8
+          ],
+          "look": [
+            1.2,
+            7,
+            1.5
+          ]
+        },
+        "lens": 35
+      },
+      "hide": [
+        "Fog"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            -1.2,
+            1.5
+          ],
+          "face": 140
+        },
+        {
+          "type": "walk",
+          "rig": "Man",
+          "from": [
+            1.0,
+            4.0
+          ],
+          "to": [
+            1.4,
+            8.5
+          ],
+          "span": [
+            0.15,
+            1
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "u": 0.3,
+          "camera": {
+            "pos": [
+              -1.7,
+              -0.5,
+              1.8
+            ],
+            "look": [
+              0.8,
+              5,
+              1.5
+            ],
+            "lens": 35
+          }
+        },
+        {
+          "word": "puppet",
+          "u": 0.9,
+          "camera": {
+            "pos": [
+              -0.85,
+              0.0,
+              1.8
+            ],
+            "look": [
+              1.3,
+              7.5,
+              1.5
+            ],
+            "lens": 35
+          },
+          "zoom": [
+            1.0,
+            1.08
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s28",
+      "text": "So he pays for his own sin, and he dies.",
+      "scene": "city",
+      "camera": {
+        "from": {
+          "pos": [
+            0.5,
+            3,
+            2.0
+          ],
+          "look": [
+            1.2,
+            10,
+            1.2
+          ]
+        },
+        "to": {
+          "pos": [
+            0.4,
+            2.0,
+            6.0
+          ],
+          "look": [
+            1.0,
+            18,
+            0.5
+          ]
+        },
+        "lens": 32
+      },
+      "hide": [
+        "God"
+      ],
+      "motion": [
+        {
+          "type": "walk",
+          "rig": "Man",
+          "from": [
+            1.4,
+            8.5
+          ],
+          "to": [
+            1.0,
+            19
+          ],
+          "ease": false
+        }
+      ],
+      "beats": [
+        {
+          "u": 0.05,
+          "camera": {
+            "pos": [
+              0.5,
+              3,
+              2.0
+            ],
+            "look": [
+              1.2,
+              10,
+              1.2
+            ],
+            "lens": 32
+          }
+        },
+        {
+          "word": "sin",
+          "u": 0.5,
+          "camera": {
+            "pos": [
+              0.45,
+              2.5,
+              4.0
+            ],
+            "look": [
+              1.1,
+              14,
+              0.8
+            ],
+            "lens": 32
+          }
+        },
+        {
+          "word": "dies",
+          "u": 1.0,
+          "camera": {
+            "pos": [
+              0.4,
+              2.0,
+              6.0
+            ],
+            "look": [
+              1.0,
+              18,
+              0.5
+            ],
+            "lens": 32
+          },
+          "zoom": [
+            1.0,
+            0.94
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s29",
+      "text": "But whoever says yes, you forgive, and you count your death as theirs.",
+      "scene": "city",
+      "camera": {
+        "from": {
+          "pos": [
+            0.2,
+            0.6,
+            1.7
+          ],
+          "look": [
+            1.0,
+            4.0,
+            1.6
+          ]
+        },
+        "to": {
+          "pos": [
+            -0.6,
+            0.9,
+            1.7
+          ],
+          "look": [
+            0.3,
+            3.2,
+            1.65
+          ]
+        },
+        "lens": 40
+      },
+      "keyword": {
+        "text": "YES",
+        "color": "#3BE36B"
+      },
+      "hide": [
+        "Fog"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "Man",
+          "at": [
+            1.0,
+            4.0
+          ],
+          "face": -20
+        },
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            -0.4,
+            2.2
+          ],
+          "face": 150
+        },
+        {
+          "type": "nod",
+          "rig": "Man",
+          "span": [
+            0.12,
+            0.5
+          ],
+          "times": 2,
+          "deg": 14
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "L",
+          "target": {
+            "rig": "Man",
+            "bone": "upperarm01.R",
+            "offset": [
+              0,
+              0,
+              0.05
+            ]
+          },
+          "hand": [
+            0.6,
+            0.6,
+            -0.3
+          ],
+          "span": [
+            0.55,
+            0.8
+          ]
+        }
+      ],
+      "clip": true,
+      "span": [
+        0.08,
+        0.85
+      ]
+    },
+    {
+      "id": "s30",
+      "text": "Now they can live with you forever.",
+      "scene": "city",
+      "camera": {
+        "from": {
+          "pos": [
+            0,
+            1.5,
+            1.6
+          ],
+          "look": [
+            0,
+            20,
+            2.5
+          ]
+        },
+        "to": {
+          "pos": [
+            0,
+            3,
+            1.6
+          ],
+          "look": [
+            0,
+            30,
+            3
+          ]
+        },
+        "lens": 30
+      },
+      "keyword": {
+        "text": "FOREVER",
+        "color": "#FFD23F"
+      },
+      "hide": [
+        "Fog"
+      ],
+      "motion": [
+        {
+          "type": "walk",
+          "rig": "God",
+          "from": [
+            -0.55,
+            6
+          ],
+          "to": [
+            -0.55,
+            10.5
+          ],
+          "ease": false
+        },
+        {
+          "type": "walk",
+          "rig": "Man",
+          "from": [
+            0.55,
+            6
+          ],
+          "to": [
+            0.55,
+            10.5
+          ],
+          "ease": false
+        }
+      ],
+      "clip": true
+    },
+    {
+      "id": "s31",
+      "text": "And you knew all of this before you ever touched the clay.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            0.3,
+            -1.4,
+            1.55
+          ],
+          "look": [
+            0.3,
+            0.3,
+            1.35
+          ]
+        },
+        "to": {
+          "pos": [
+            0.3,
+            -1.05,
+            1.5
+          ],
+          "look": [
+            0.3,
+            0.3,
+            1.3
+          ]
+        },
+        "lens": 40
+      },
+      "hide": [
+        "Man",
+        "ClayMound",
+        "Adam"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            0.3,
+            0.4
+          ],
+          "face": 0
+        },
+        {
+          "type": "move",
+          "obj": "ClayLump",
+          "keys": [
+            [
+              0,
+              [
+                0.3,
+                0.05,
+                1.22
+              ]
+            ],
+            [
+              1,
+              [
+                0.3,
+                0.05,
+                1.22
+              ]
+            ]
+          ]
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "R",
+          "target": [
+            0.21,
+            0.07,
+            1.2
+          ],
+          "hand": [
+            0.5,
+            -0.5,
+            0.4
+          ]
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "L",
+          "target": [
+            0.39,
+            0.07,
+            1.2
+          ],
+          "hand": [
+            -0.5,
+            -0.5,
+            0.4
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "u": 0.5,
+          "camera": {
+            "pos": [
+              0.3,
+              -1.15,
+              1.5
+            ],
+            "look": [
+              0.3,
+              0.3,
+              1.32
+            ],
+            "lens": 40
+          },
+          "zoom": [
+            1.0,
+            1.1
+          ],
+          "focus": [
+            50,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s32",
+      "text": "Congratulations. You made someone who loves you by choice.",
+      "scene": "garden_real",
+      "camera": {
+        "from": {
+          "pos": [
+            0.2,
+            -1.9,
+            1.65
+          ],
+          "look": [
+            0.2,
+            0.55,
+            1.5
+          ]
+        },
+        "to": {
+          "pos": [
+            0.2,
+            -7.5,
+            4.5
+          ],
+          "look": [
+            0.4,
+            2.0,
+            1.0
+          ]
+        },
+        "lens": 35
+      },
+      "keyword": {
+        "text": "BY CHOICE",
+        "color": "#FF4FB4"
+      },
+      "hide": [
+        "Man",
+        "ClayMound"
+      ],
+      "motion": [
+        {
+          "type": "place",
+          "rig": "God",
+          "at": [
+            -0.25,
+            0.5
+          ],
+          "face": 100
+        },
+        {
+          "type": "place",
+          "rig": "Adam",
+          "at": [
+            0.6,
+            0.55
+          ],
+          "face": -100
+        },
+        {
+          "type": "reach",
+          "rig": "God",
+          "side": "R",
+          "target": {
+            "rig": "Adam",
+            "bone": "upperarm01.L",
+            "offset": [
+              0,
+              0.03,
+              0.1
+            ]
+          },
+          "hand": [
+            1,
+            0.3,
+            -0.6
+          ],
+          "span": [
+            0.12,
+            0.35
+          ]
+        }
+      ],
+      "clip": true
+    }
+  ]
+}
